@@ -1,0 +1,3 @@
+101 Ram Kathmandu 9841234567
+102 Sita Kritipur 9800000000
+106 Hari Kritipur 9800000000
