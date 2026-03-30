@@ -16,7 +16,7 @@ struct FPNode
 int main()
 {
 
-    int T, I, min_sup;
+        int T, I, min_sup;
     int D[MAX_TRANSACTIONS][MAX_ITEMS];
 
     printf("Enter number of transactions: ");
